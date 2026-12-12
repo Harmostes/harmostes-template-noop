@@ -10,7 +10,7 @@ metadata:
 spec:
   source:
     forge: github
-    repo: tibrezus/harmostes-template-noop
+    repo: Harmostes/harmostes-template-noop
     path: template.yaml
     branch: main
     secretRef:
